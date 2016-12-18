@@ -21,7 +21,7 @@
 ### Error
 
 ```
-/error "/sc/server/start" s:host i:port s:message
+/error "/sc/server/start" s:message
 ```
 
 # Stop scsynth
