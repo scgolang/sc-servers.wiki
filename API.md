@@ -30,7 +30,7 @@ If there was an error:
 ### Request
 
 ```
-/sc/server/stop
+/sc/server/stop s:ulid
 ```
 
 ### Reply
