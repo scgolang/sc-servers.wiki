@@ -14,9 +14,10 @@ In the case that scsynth was started successfully:
 /reply "/sc/server/start" s:host i:port
 ```
 
-Note that argument 2 is a [unique identifer](https://github.com/alizain/ulid) used in requests to stop the server.
+#### Notes
 
-To start using the scsynth OSC api, send UDP traffic to `host:port`.
+* Argument 2 is a [unique identifer](https://github.com/alizain/ulid) used in requests to stop the server.
+* To start using the scsynth OSC api, send UDP traffic to `host:port`.
 
 If there was an error:
 
