@@ -1,14 +1,14 @@
-## Start new scsynth
+#Start new scsynth
 
-### Request
+## Request
 
 ```
 /sc/server/start
 ```
 
-### Reply
+## Reply
 
-In the case that scsynth was started successfully:
+### Success
 
 ```
 /reply "/sc/server/start" s:host i:port
@@ -18,29 +18,29 @@ In the case that scsynth was started successfully:
 
 * To start using the scsynth OSC api, send UDP traffic to `host:port`.
 
-If there was an error:
+### Error
 
 ```
 /error "/sc/server/start" s:host i:port s:message
 ```
 
-## Stop scsynth
+# Stop scsynth
 
-### Request
+## Request
 
 ```
 /sc/server/stop s:host i:port
 ```
 
-### Reply
+## Reply
 
-In the case that scsynth was stopped successfully:
+### Success
 
 ```
 /reply "/sc/server/stop" s:host i:port
 ```
 
-If there was an error:
+### Error
 
 ```
 /error "/sc/server/stop" s:host i:port s:message
