@@ -3,8 +3,12 @@
 ### Request
 
 ```
-/sc/server/start
+/sc/server/start s:ulid
 ```
+
+#### Notes
+
+* Clients should generate a unique identifier for the new scsynth instance. The rest of the API depends on this. If you don't provide this expect an error response.
 
 ### Reply
 
@@ -44,5 +48,5 @@ In the case that scsynth was started successfully:
 If there was an error:
 
 ```
-/error "/sc/server/stop" s:message
+/error "/sc/server/stop" s:ulid s:message
 ```
