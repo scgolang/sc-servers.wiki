@@ -11,7 +11,7 @@
 In the case that scsynth was started successfully:
 
 ```
-/reply "/sc/server/start" s:host i:port
+/reply "/sc/server/start" s:ulid s:host i:port
 ```
 
 #### Notes
@@ -30,7 +30,7 @@ If there was an error:
 ### Request
 
 ```
-/sc/server/start
+/sc/server/stop
 ```
 
 ### Reply
@@ -38,11 +38,11 @@ If there was an error:
 In the case that scsynth was started successfully:
 
 ```
-/reply "/sc/server/start" s:ulid s:host i:port
+/reply "/sc/server/stop" s:ulid
 ```
 
 If there was an error:
 
 ```
-/error "/sc/server/start" s:message
+/error "/sc/server/stop" s:message
 ```
