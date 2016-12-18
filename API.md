@@ -8,7 +8,7 @@
 
 #### Notes
 
-* Clients should generate a unique identifier for the new scsynth instance. The rest of the API depends on this. If you don't provide this expect an error response.
+* Clients should generate a unique identifier for the new scsynth instance. The rest of the API depends on this. If you don't provide this expect an error response. [ulid](https://github.com/alizain/ulid#implementations-in-other-languages) libraries exist for many different programming languages and provide an easy way to generate universally unique identifiers.
 
 ### Reply
 
